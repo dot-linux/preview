@@ -3,9 +3,9 @@
 
 #include "pdfworker.h"
 
-#include "cutefish/pdf/document.h"
+#include "dot/pdf/document.h"
 
-using namespace cutefish;
+using namespace dot;
 
 PdfWorker::PdfWorker()
     : m_thread([this] { threadMain(); })

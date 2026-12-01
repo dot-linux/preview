@@ -12,9 +12,9 @@
 #include "ui/text_field.h"
 #include "ui/window.h"
 
-using namespace cutefish;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
+using namespace dot;
+using dot::i18n::format;
+using dot::i18n::tr;
 
 class PasswordDialog::Content : public ui::ColumnLayout
 {

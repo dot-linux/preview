@@ -16,7 +16,7 @@
 
 #include <algorithm>
 
-using namespace cutefish;
+using namespace dot;
 
 Application::Application(PreviewSettings& settings)
     : m_settings(settings)

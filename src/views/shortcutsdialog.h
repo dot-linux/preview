@@ -5,7 +5,7 @@
 
 #include <memory>
 
-namespace cutefish::ui {
+namespace dot::ui {
 class DialogWindow;
 class Window;
 }
@@ -15,7 +15,7 @@ class Window;
 class ShortcutsDialog
 {
 public:
-    explicit ShortcutsDialog(cutefish::ui::Window* parent);
+    explicit ShortcutsDialog(dot::ui::Window* parent);
     ~ShortcutsDialog();
 
     void show();
@@ -26,6 +26,6 @@ private:
     class Row;
     class Scroller;
 
-    cutefish::ui::Window* m_parent;
-    std::unique_ptr<cutefish::ui::DialogWindow> m_dialog;
+    dot::ui::Window* m_parent;
+    std::unique_ptr<dot::ui::DialogWindow> m_dialog;
 };

@@ -2,8 +2,8 @@
 Version=1.0
 Name=Preview
 Comment=View images and PDF documents
-Exec=cutefish-preview %F
-Icon=cutefish-preview
+Exec=dot-preview %F
+Icon=dot-preview
 Terminal=false
 Type=Application
 Categories=Graphics;Viewer;Office;
